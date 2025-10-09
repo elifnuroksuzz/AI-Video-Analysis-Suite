@@ -1,0 +1,26 @@
+{
+    "report_info": {
+        "generated_at": "2025-10-09T14:54:24.959994",
+        "module": "opticalflow",
+        "version": "1.0.0"
+    },
+    "video_info": {
+        "path": "deneme.mp4",
+        "filename": "deneme.mp4",
+        "frame_count": 409,
+        "fps": 29,
+        "width": 480,
+        "height": 848,
+        "duration": 14.10344827586207
+    },
+    "processing": {
+        "frames_processed": 409,
+        "processing_time": 4.681934356689453,
+        "average_fps": 87.35705561860966,
+        "start_time": "2025-10-09T14:54:20.265061",
+        "end_time": "2025-10-09T14:54:24.946996"
+    },
+    "analysis_results": {
+        "total_vectors": 2582,
+        "avg_magnitude": [
+            

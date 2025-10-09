@@ -1,0 +1,31 @@
+{
+  "report_info": {
+    "generated_at": "2025-10-09T14:45:33.139161",
+    "module": "face",
+    "version": "1.0.0"
+  },
+  "video_info": {
+    "path": "deneme.mp4",
+    "filename": "deneme.mp4",
+    "frame_count": 409,
+    "fps": 29,
+    "width": 480,
+    "height": 848,
+    "duration": 14.10344827586207
+  },
+  "processing": {
+    "frames_processed": 409,
+    "processing_time": 14.126632928848267,
+    "average_fps": 28.95240515273624,
+    "start_time": "2025-10-09T14:45:19.000528",
+    "end_time": "2025-10-09T14:45:33.127161"
+  },
+  "analysis_results": {
+    "summary": {
+      "total_faces_detected": 0,
+      "frames_with_faces": 0,
+      "max_faces_in_single_frame": 0,
+      "avg_faces_per_frame": 0
+    }
+  }
+}

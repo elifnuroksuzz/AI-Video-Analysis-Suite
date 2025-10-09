@@ -1,0 +1,36 @@
+{
+  "video": {
+    "default_fps": 30,
+    "default_resolution": [1920, 1080],
+    "supported_formats": [".mp4", ".avi", ".mov", ".mkv"]
+  },
+  "detection": {
+    "face_detection": {
+      "enabled": true,
+      "min_neighbors": 8,
+      "scale_factor": 1.15,
+      "min_size": [50, 50]
+    },
+    "motion_detection": {
+      "enabled": true,
+      "threshold": 25,
+      "min_area": 500
+    },
+    "object_detection": {
+      "enabled": false,
+      "confidence_threshold": 0.5
+    }
+  },
+  "processing": {
+    "resize_frame": true,
+    "target_width": 640,
+    "show_fps": true,
+    "save_output": true
+  },
+  "paths": {
+    "input_dir": "data/input",
+    "output_dir": "data/output",
+    "models_dir": "models",
+    "reports_dir": "reports"
+  }
+}

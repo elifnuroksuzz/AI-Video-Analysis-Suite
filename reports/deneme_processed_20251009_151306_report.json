@@ -1,0 +1,36 @@
+{
+    "report_info": {
+        "generated_at": "2025-10-09T15:13:21.673283",
+        "module": "face",
+        "version": "2.0.0",
+        "generator": "Advanced Video Analysis System"
+    },
+    "video_info": {
+        "path": "deneme.mp4",
+        "filename": "deneme.mp4",
+        "frame_count": 409,
+        "fps": 29,
+        "width": 480,
+        "height": 848,
+        "duration": 14.10344827586207
+    },
+    "processing": {
+        "frames_processed": 409,
+        "processing_time": 14.97,
+        "average_fps": 27.32,
+        "start_time": "2025-10-09T15:13:06.689533",
+        "end_time": "2025-10-09T15:13:21.661302"
+    },
+    "analysis_results": {
+        "total_faces_detected": 298,
+        "frames_with_faces": 249,
+        "max_faces_in_frame": 2,
+        "summary": {
+            "total_faces_detected": 298,
+            "frames_with_faces": 249,
+            "max_faces_in_single_frame": 2,
+            "avg_faces_per_frame": 1.2,
+            "detection_success_rate": 100.0
+        }
+    }
+}

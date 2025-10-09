@@ -1,0 +1,31 @@
+# Video İşleme
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+
+# Bilimsel Hesaplama
+numpy==1.26.4
+scipy==1.11.3
+
+# Görselleştirme
+matplotlib==3.8.0
+seaborn==0.13.0
+plotly==5.17.0
+
+# Veri İşleme
+pandas==2.1.1
+
+# Makine Öğrenmesi (Opsiyonel - YOLO için)
+# tensorflow==2.14.0
+# torch==2.1.0
+
+# GUI
+tk==0.1.0
+
+# Performans
+tqdm==4.66.1
+
+# Dosya İşleme
+pillow==10.1.0
+
+# Konfigürasyon
+pyyaml==6.0.1
