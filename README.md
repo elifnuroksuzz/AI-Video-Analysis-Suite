@@ -1,6 +1,3 @@
-# 🎬 **Kısa ve Düzgün README.md**
-
-```markdown
 # 🎬 AI Video Analysis Suite
 
 <p align="center">
@@ -22,7 +19,6 @@ Modern bilgisayarlı görü teknolojileri ile geliştirilmiş profesyonel video 
 - 🔄 **Video Karşılaştırma** - Yan yana görüntüleme
 
 ## 🚀 Hızlı Başlangıç
-
 ```bash
 # Klonla
 git clone https://github.com/emredeveloper/AI-Video-Analysis-Suite.git
@@ -36,7 +32,6 @@ python src/gui_app.py
 
 # CLI Kullan
 python main.py video.mp4 -m face
-```
 
 ## 📊 Performans
 
