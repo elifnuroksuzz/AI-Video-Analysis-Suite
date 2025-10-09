@@ -33,6 +33,8 @@ python src/gui_app.py
 # CLI Kullan
 python main.py video.mp4 -m face
 
+```
+
 ## 📊 Performans
 
 | Modül | FPS | Doğruluk |
@@ -87,5 +89,18 @@ MIT License
 <p align="center">Made with ❤️ using Python & OpenCV</p>
 ```
 
----
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
